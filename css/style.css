@@ -8,16 +8,22 @@
      url(header-font.svg#svgFontName) format('svg');
 }
 
+body{
+    background-color: black;
+}
+
 h1{
     font-family: header-font;
-    font-size:100px
+    font-size: 700%;
+    
+
 }
 
 
 #wrapper{
     display: grid;
-    width: 100vw;
-    height: 120vh;
+    width: 100%;
+    height: 200vh;
     grid-template-areas: 
     'hdr hdr'
     'img img'
@@ -27,26 +33,73 @@ h1{
     'fot fot'
     ;
     grid-template-columns: 2fr 1fr;
-    grid-template-rows: 1fr 10% 1fr 1fr 4fr 1fr;
+    grid-template-rows: 2fr 2fr 0.5fr 2fr 5fr 2fr;
 
 }
 
 header{
-    
+    display: flex;
+    border-width: 0.5vh;
+    border-color: black;
+    border-style: solid;
+    padding-left: 10%;
+    align-items: center;
     grid-area: hdr;
-    background-color: aqua;
+    height: 25vh;
+
+    background: #EF5C8B;
+    
+    background: linear-gradient(90deg, rgba(239, 92, 139, 1) 0%, rgba(255, 255, 255, 1) 30%, rgba(110, 145, 155, 1) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#EF5C8B", endColorstr="#6E919B", GradientType=1);
+}
+
+#topimgarea{
+    grid-area: img;
+    
+
 }
 
 #topimg{
- 
-    grid-area: img;
-    background-color: red;
+    height: 100%;
+    width: 100%;
 }
 
 nav{
-
+    display: flex;
     grid-area: nav;
-    background-color:rgb(0, 255, 102) ;
+    background-color:black ;
+    justify-content: space-around;
+    align-items: center;
+    border-color:#EF5C8B;
+    border-top-style:ridge;
+    border-bottom-style:ridge;
+    border-width: 2.5vh;
+
+}
+
+nav a{
+    display: block;
+    
+    border-style: solid;
+    
+    border-radius: 15px;
+    border-width: 1vw;
+    font-size: 130%;
+    margin:2%;
+    text-decoration: none;
+    
+    transition: all 0.2s ease;
+    background-color:#6E919B;
+    border-color: #6E919B;
+    color:black;
+}
+
+nav a:hover{
+    transform: scale(1.05);
+    background-color:  #EF5C8B;
+    border-color: #EF5C8B;
+    color: white;
+    transition: all 0.2s ease;
 }
 
 article{
