@@ -20,6 +20,7 @@ body{
 }
 
 
+
 #wrapper{
     display: grid;
     width: 100%;
@@ -33,7 +34,7 @@ body{
     'fot fot'
     ;
     grid-template-columns: 2fr 1fr;
-    grid-template-rows: 2fr 2fr 0.5fr 2fr 5fr 2fr;
+    grid-template-rows: 2fr 2fr 0.5fr 2fr 5fr 3fr;
 
 }
 
@@ -134,15 +135,50 @@ main h2{
     text-underline-offset: 15%;
     text-decoration-color: #EF5C8B;
 }
+/*
+ FIXA ASIDE OCH BILDER I ASIDE
+FÖRSÖK VIDARE MEN OM DU MÅSTE BARA IGNORERA
+
 
 aside{
-
+    display: grid;
+    border-radius: 2vw;
     grid-area: asd;
-    background-color: aquamarine;
+    background-color:#6E919B;
+    margin: 1%;
+    padding: 1%;
+    
+    align-items: center;
+
+    grid-template-areas: 
+    'actual actual'
+    'faker faker'
+    'faker faker'
+    ;
+    
+}
+.sideimg{
+    grid-area: actual;
+   
+    width: 100%;
+    background-image:url("../img/kids_dance1.jpg") ;
 }
 
+*/
 footer{
-
+    padding-left: 10vw;
     grid-area: fot;
-    background-color: blueviolet;
+    background-color: black;
+    color: white;
+    font-size: large;
+    padding-bottom: 1vh;
 }
+
+#kontakt{
+    font-size: 200%;
+    text-decoration: underline;
+    text-underline-offset: 3.7vh;
+    
+}
+
+
