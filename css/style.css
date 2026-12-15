@@ -8,6 +8,17 @@
      url(header-font.svg#svgFontName) format('svg');
 }
 
+
+*{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    font-style: normal;
+    font-variation-settings:
+      "wdth" 100;
+  }
+
+
 body{
     background-color: black;
 }
@@ -49,7 +60,7 @@ header{
     height: 25vh;
     
     background: linear-gradient(90deg, rgba(239, 92, 139, 1) 0%, rgba(255, 255, 255, 1) 30%, rgba(110, 145, 155, 1) 100%);
-    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#EF5C8B", endColorstr="#6E919B", GradientType=1);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#EF5C8B", endColorstr="#8EB6C1", GradientType=1);
 }
 
 #topimgarea{
@@ -71,7 +82,7 @@ nav{
     align-items: center;
     border-color:#EF5C8B;
     border-top-style:ridge;
-    border-bottom-style:ridge;
+  
     border-width: 2.5vh;
 
 }
@@ -88,8 +99,8 @@ nav{
     text-decoration: none;
     
     transition: all 0.2s ease;
-    background-color:#6E919B;
-    border-color: #6E919B;
+    background-color:#8EB6C1;
+    border-color: #8EB6C1;
     color:black;
 }
 
@@ -120,6 +131,8 @@ section article{
 
 }
 
+
+
 main{
     display: block;
     border-radius: 2vw;
@@ -145,7 +158,7 @@ aside{
     display: grid;
     border-radius: 2vw;
     grid-area: asd;
-    background-color:#6E919B;
+    background-color:#8EB6C1;
     margin: 1%;
     padding: 1%;
     
