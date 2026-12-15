@@ -33,7 +33,7 @@ body{
     'main asd'
     'fot fot'
     ;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 4fr 1fr;
     grid-template-rows: 2fr 2fr 0.5fr 2fr 5fr 3fr;
 
 }
@@ -78,7 +78,7 @@ nav{
 
 .click{
     display: block;
-    
+    text-align: center;
     border-style: solid;
     
     border-radius: 15px;
@@ -93,7 +93,7 @@ nav{
     color:black;
 }
 
-nav a:hover{
+.click:hover{
     transform: scale(1.05);
     background-color:  #EF5C8B;
     border-color: #EF5C8B;
@@ -127,6 +127,7 @@ main{
     background-color: white;
     padding: 2%;
     margin: 1%;
+    margin-left: 8%;
 
 }
 
@@ -181,4 +182,47 @@ footer{
     
 }
 
+.card-container{
+    display: flex;
+    justify-content: space-around;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
 
+.card{
+    margin: 1%;
+    border-width: 2px ;
+    border-radius: 3vw;
+    padding: 3%;
+    width: 200px;
+    border-style: solid;
+    transition: all 0.2s ease-in-out;
+}
+
+.card h2{
+    text-align: center;
+}
+
+.card:has(.click:hover){
+   border-color: #EF5C8B; 
+   border-width: 0.7vw;
+   transition: all 0.2s ease-in-out;
+
+}
+
+.card-image1{
+    background-image: url(../img/break.jpg);
+}
+.card-image2{
+    background-image: url(../img/hip.jpg);
+}
+.card-image3{
+    background-image: url(../img/street.jpg);
+}
+.car{
+    height: 30vh;
+   
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+    
+}
