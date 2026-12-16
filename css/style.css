@@ -153,36 +153,7 @@ main h2{
     text-underline-offset: 15%;
     text-decoration-color: #EF5C8B;
 }
-/*
- FIXA ASIDE OCH BILDER I ASIDE
-FÖRSÖK VIDARE MEN OM DU MÅSTE BARA IGNORERA
 
-
-aside{
-    display: grid;
-    border-radius: 2vw;
-    grid-area: asd;
-    background-color:#8EB6C1;
-    margin: 1%;
-    padding: 1%;
-    
-    align-items: center;
-
-    grid-template-areas: 
-    'actual actual'
-    'faker faker'
-    'faker faker'
-    ;
-    
-}
-.sideimg{
-    grid-area: actual;
-   
-    width: 100%;
-    background-image:url("../img/kids_dance1.jpg") ;
-}
-
-*/
 footer{
     padding-left: 10vw;
     grid-area: fot;
